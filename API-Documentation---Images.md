@@ -37,3 +37,14 @@ The response will look something like this:
     "path": "files.askir.me/asdf.png"
 }
 ```
+
+### Error Handling
+
+If anything goes wrong during your request, ESRA will respond with an HTTP error code as accurately as possible. In addition, it will respond with a JSON Object like this listing all the error messages it could think of, sorted descending by importance:
+```JSON
+{
+  "messages" : [
+    "message1", "message2"
+  ]
+}
+``
